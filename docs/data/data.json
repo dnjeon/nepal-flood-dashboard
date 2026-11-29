@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-29T02:36:48.294439+00:00",
-  "total": 3,
+  "updated_at": "2026-11-29T10:57:42.961764+00:00",
+  "total": 4,
   "highlight_count": 0,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 1,
+      "count": 3,
       "error": null
     },
     {
@@ -18,7 +18,7 @@
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -54,26 +54,37 @@
   ],
   "items": [
     {
-      "title": "Nearly 100 days on, Bhotekoshi flood survivors struggle for shelter, support",
-      "link": "https://risingnepaldaily.com/news/89139",
-      "summary": "Kathmandu, Nov. 29: Nearly 100 days have passed since the devastating Bhotekoshi disaster, but hundreds of displaced peo...",
-      "source": "The Rising Nepal",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": "2026-11-28T23:59:29+00:00",
-      "published_ts": 1795910369.0
-    },
-    {
-      "title": "Insurance payouts complicated as vehicles damaged in Bhotekoshi floods remain missing",
-      "link": "https://english.onlinekhabar.com/insurance-payouts-complicated-as-vehicles-damaged-in-bhotekoshi-floods-remain-missing.html",
-      "summary": "Kathmandu, November 27 Legal and technical complications have emerged in the insurance claim process for vehicles swept away by the devastating Rasuwa-Bhotekoshi floods, as their physical remains have not been recovered. A total of 409 vehicles were found to have been damaged in the devastating floods that occurred on Bhadra 10. The disaster also resulted […] The post Insurance payouts complicated",
+      "title": "Bridge construction to begin within a month, says minister",
+      "link": "https://english.onlinekhabar.com/bridge-construction-to-begin-within-a-month-says-minister.html",
+      "summary": "Damauli (Tanahun), November 29 Minister for Infrastructure Development Sunil Lamsal has pledged to begin construction of the Ghumune Bridge connecting Tanahun and Chitwan within a month. He made the commitment against the backdrop of the bridge remaining incomplete 12 years after construction began over the Trishuli River. The bridge is intended to connect Aanbukhaireni Rural […] The post Bridge c",
       "source": "Online Khabar (EN)",
       "flag": "🇳🇵",
       "country": "NP",
       "highlight": false,
-      "published": "2026-11-27T09:47:03+00:00",
-      "published_ts": 1795772823.0
+      "published": "2026-11-29T10:47:41+00:00",
+      "published_ts": 1795949261.0
+    },
+    {
+      "title": "Pontoon bridge installed across Trishuli river at Furke Khola",
+      "link": "https://kathmandupost.com/national/2026/11/29/pontoon-bridge-installed-across-trishuli-river-at-furke-khola",
+      "summary": "Brought from Bardiya after lying unused for nearly 13 years, the bridge is expected to open on Tuesday, restoring a vital connection severed when floods washed away the permanent crossing.",
+      "source": "The Kathmandu Post",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": null,
+      "published_ts": 0
+    },
+    {
+      "title": "Three months after Bhotekoshi flood, Rasuwa remains cut off by road",
+      "link": "https://kathmandupost.com/national/2026/11/29/three-months-after-bhotekoshi-flood-rasuwa-remains-cut-off-by-road",
+      "summary": "The absence of a temporary road link has left residents of Gosainkunda and Aamachhodingmo reliant on helicopters for medical emergencies, while authorities aim to install a Bailey bridge by mid-December.",
+      "source": "The Kathmandu Post",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": null,
+      "published_ts": 0
     },
     {
       "title": "On Langtang Lirung, locating the source of Nepal’s Bhotekoshi disaster",
