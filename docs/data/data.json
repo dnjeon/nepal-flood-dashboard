@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T21:33:07.431952+00:00",
-  "total": 2,
+  "updated_at": "2026-11-29T02:36:48.294439+00:00",
+  "total": 3,
   "highlight_count": 0,
   "sources": [
     {
@@ -18,7 +18,7 @@
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -54,6 +54,17 @@
   ],
   "items": [
     {
+      "title": "Nearly 100 days on, Bhotekoshi flood survivors struggle for shelter, support",
+      "link": "https://risingnepaldaily.com/news/89139",
+      "summary": "Kathmandu, Nov. 29: Nearly 100 days have passed since the devastating Bhotekoshi disaster, but hundreds of displaced peo...",
+      "source": "The Rising Nepal",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-11-28T23:59:29+00:00",
+      "published_ts": 1795910369.0
+    },
+    {
       "title": "Insurance payouts complicated as vehicles damaged in Bhotekoshi floods remain missing",
       "link": "https://english.onlinekhabar.com/insurance-payouts-complicated-as-vehicles-damaged-in-bhotekoshi-floods-remain-missing.html",
       "summary": "Kathmandu, November 27 Legal and technical complications have emerged in the insurance claim process for vehicles swept away by the devastating Rasuwa-Bhotekoshi floods, as their physical remains have not been recovered. A total of 409 vehicles were found to have been damaged in the devastating floods that occurred on Bhadra 10. The disaster also resulted […] The post Insurance payouts complicated",
@@ -65,9 +76,9 @@
       "published_ts": 1795772823.0
     },
     {
-      "title": "Bhotekoshi flood victims may get up to Rs800,000 for new homes",
-      "link": "https://kathmandupost.com/national/2026/11/27/bhotekoshi-flood-victims-may-get-up-to-rs800-000-for-new-homes",
-      "summary": "The government plans to provide one-time housing grants based on geographical regions, while families who lost their land will be included in an integrated housing programme.",
+      "title": "On Langtang Lirung, locating the source of Nepal’s Bhotekoshi disaster",
+      "link": "https://kathmandupost.com/climate-environment/2026/11/29/on-langtang-lirung-locating-the-source-of-nepal-s-bhotekoshi-disaster",
+      "summary": "A journey to the northern face of the mountain offers a closer look at the possible origin of the disaster and raises questions about Nepal’s disaster preparedness and response.",
       "source": "The Kathmandu Post",
       "flag": "🇳🇵",
       "country": "NP",
