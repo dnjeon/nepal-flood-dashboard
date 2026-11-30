@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-11-30T01:16:34.201489+00:00",
-  "total": 4,
+  "updated_at": "2026-11-30T09:57:42.276205+00:00",
+  "total": 5,
   "highlight_count": 0,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null
     },
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 1,
+      "count": 3,
       "error": null
     },
     {
@@ -54,15 +54,37 @@
   ],
   "items": [
     {
-      "title": "Bridge construction to begin within a month, says minister",
-      "link": "https://english.onlinekhabar.com/bridge-construction-to-begin-within-a-month-says-minister.html",
-      "summary": "Damauli (Tanahun), November 29 Minister for Infrastructure Development Sunil Lamsal has pledged to begin construction of the Ghumune Bridge connecting Tanahun and Chitwan within a month. He made the commitment against the backdrop of the bridge remaining incomplete 12 years after construction began over the Trishuli River. The bridge is intended to connect Aanbukhaireni Rural […] The post Bridge c",
+      "title": "Govt plans to ban new construction in Rasuwa-Bhotekoshi flood-affected areas",
+      "link": "https://english.onlinekhabar.com/ban-new-construction-rasuwa-flood-areas.html",
+      "summary": "Kathmandu, November 30 The government is preparing to declare areas affected by the Rasuwa-Bhotekoshi floods as temporary no-construction zones, prohibiting the building of new structures within the flood-mark boundary. A meeting of the Executive Committee of the National Disaster Risk Reduction and Management Authority, held on November 26, decided that the Ministry of Energy, Water […] The post ",
       "source": "Online Khabar (EN)",
       "flag": "🇳🇵",
       "country": "NP",
       "highlight": false,
-      "published": "2026-11-29T10:47:41+00:00",
-      "published_ts": 1795949261.0
+      "published": "2026-11-30T09:15:36+00:00",
+      "published_ts": 1796030136.0
+    },
+    {
+      "title": "Government plans grants of up to Rs 800,000 and loans of Rs 2.5 million for flood-damaged homes",
+      "link": "https://english.onlinekhabar.com/govt-grants-loans-flood-rasuwa.html",
+      "summary": "Kathmandu, November 30 The government is preparing to provide grants of up to Rs 800,000 and concessional loans of up to Rs 2.5 million to rebuild homes damaged by the Rasuwa-Bhotekoshi disaster. A meeting of the Executive Committee of the National Disaster Risk Reduction and Management Authority, held on November 26, decided to make the […] The post Government plans grants of up to Rs 800,000 and",
+      "source": "Online Khabar (EN)",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-11-30T09:11:22+00:00",
+      "published_ts": 1796029882.0
+    },
+    {
+      "title": "Fees waived for copies of Class 10 marksheets for Bhotekoshi flood-affected students",
+      "link": "https://english.onlinekhabar.com/fees-waived-class-10-marksheets.html",
+      "summary": "Kathmandu, November 30 The government has decided to waive the fee for providing copies of Class 10 certificates and marksheets to students affected by the Rasuwa-Bhotekoshi flood whose documents were destroyed. Information and Communications Minister Bikram Timilsina said the Council of Ministers meeting on Monday decided to provide affected students with a one-time free copy […] The post Fees wa",
+      "source": "Online Khabar (EN)",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-11-30T07:43:57+00:00",
+      "published_ts": 1796024637.0
     },
     {
       "title": "Pontoon bridge installed across Trishuli river at Furke Khola",
@@ -79,17 +101,6 @@
       "title": "Three months after Bhotekoshi flood, Rasuwa remains cut off by road",
       "link": "https://kathmandupost.com/national/2026/11/29/three-months-after-bhotekoshi-flood-rasuwa-remains-cut-off-by-road",
       "summary": "The absence of a temporary road link has left residents of Gosainkunda and Aamachhodingmo reliant on helicopters for medical emergencies, while authorities aim to install a Bailey bridge by mid-December.",
-      "source": "The Kathmandu Post",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": null,
-      "published_ts": 0
-    },
-    {
-      "title": "On Langtang Lirung, locating the source of Nepal’s Bhotekoshi disaster",
-      "link": "https://kathmandupost.com/climate-environment/2026/11/29/on-langtang-lirung-locating-the-source-of-nepal-s-bhotekoshi-disaster",
-      "summary": "A journey to the northern face of the mountain offers a closer look at the possible origin of the disaster and raises questions about Nepal’s disaster preparedness and response.",
       "source": "The Kathmandu Post",
       "flag": "🇳🇵",
       "country": "NP",
