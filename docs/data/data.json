@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T23:12:35.959788+00:00",
-  "total": 5,
+  "updated_at": "2026-12-01T11:55:10.317222+00:00",
+  "total": 3,
   "highlight_count": 0,
   "sources": [
     {
@@ -12,13 +12,13 @@
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 3,
+      "count": 0,
       "error": null
     },
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -54,37 +54,15 @@
   ],
   "items": [
     {
-      "title": "Govt plans to ban new construction in Rasuwa-Bhotekoshi flood-affected areas",
-      "link": "https://english.onlinekhabar.com/ban-new-construction-rasuwa-flood-areas.html",
-      "summary": "Kathmandu, November 30 The government is preparing to declare areas affected by the Rasuwa-Bhotekoshi floods as temporary no-construction zones, prohibiting the building of new structures within the flood-mark boundary. A meeting of the Executive Committee of the National Disaster Risk Reduction and Management Authority, held on November 26, decided that the Ministry of Energy, Water […] The post ",
-      "source": "Online Khabar (EN)",
+      "title": "Relief package announced for survivors of Bhotekoshi-Trishuli river system floods",
+      "link": "https://risingnepaldaily.com/news/89237",
+      "summary": "Kathmandu, Dec 1: The government has introduced a relief package, targeting those affected by the August 26 floods in th...",
+      "source": "The Rising Nepal",
       "flag": "🇳🇵",
       "country": "NP",
       "highlight": false,
-      "published": "2026-11-30T09:15:36+00:00",
-      "published_ts": 1796030136.0
-    },
-    {
-      "title": "Government plans grants of up to Rs 800,000 and loans of Rs 2.5 million for flood-damaged homes",
-      "link": "https://english.onlinekhabar.com/govt-grants-loans-flood-rasuwa.html",
-      "summary": "Kathmandu, November 30 The government is preparing to provide grants of up to Rs 800,000 and concessional loans of up to Rs 2.5 million to rebuild homes damaged by the Rasuwa-Bhotekoshi disaster. A meeting of the Executive Committee of the National Disaster Risk Reduction and Management Authority, held on November 26, decided to make the […] The post Government plans grants of up to Rs 800,000 and",
-      "source": "Online Khabar (EN)",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": "2026-11-30T09:11:22+00:00",
-      "published_ts": 1796029882.0
-    },
-    {
-      "title": "Fees waived for copies of Class 10 marksheets for Bhotekoshi flood-affected students",
-      "link": "https://english.onlinekhabar.com/fees-waived-class-10-marksheets.html",
-      "summary": "Kathmandu, November 30 The government has decided to waive the fee for providing copies of Class 10 certificates and marksheets to students affected by the Rasuwa-Bhotekoshi flood whose documents were destroyed. Information and Communications Minister Bikram Timilsina said the Council of Ministers meeting on Monday decided to provide affected students with a one-time free copy […] The post Fees wa",
-      "source": "Online Khabar (EN)",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": "2026-11-30T07:43:57+00:00",
-      "published_ts": 1796024637.0
+      "published": "2026-12-01T08:20:59+00:00",
+      "published_ts": 1796113259.0
     },
     {
       "title": "Government offers interest subsidies to Bhotekoshi flood-hit borrowers",
