@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T12:32:42.030805+00:00",
-  "total": 2,
+  "updated_at": "2026-12-04T08:08:05.576226+00:00",
+  "total": 1,
   "highlight_count": 0,
   "sources": [
     {
@@ -36,7 +36,7 @@
     {
       "name": "Yonhap 연합뉴스",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -53,17 +53,6 @@
     }
   ],
   "items": [
-    {
-      "title": "네팔 정부, 대홍수 99일만에 실종자 3천915명를 사망자로 판정",
-      "link": "https://www.yna.co.kr/view/AKR20261203176800084",
-      "summary": "(하노이=연합뉴스) 박진형 특파원 = 네팔 정부의 국가재난위험경감관리청(재난관리청)이 3일(현지시간) 지난 8월 대홍수 때 실종된 3천915명을...",
-      "source": "Yonhap 연합뉴스",
-      "flag": "🇰🇷",
-      "country": "KR",
-      "highlight": false,
-      "published": "2026-12-03T08:31:45+00:00",
-      "published_ts": 1796286705.0
-    },
     {
       "title": "Authorities begin process to hand over 13 Bhotekoshi flood victims’ bodies to families",
       "link": "https://kathmandupost.com/national/2026/12/03/authorities-begin-process-to-hand-over-13-bhotekoshi-flood-victims-bodies-to-families",
