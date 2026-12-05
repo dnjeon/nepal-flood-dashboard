@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T13:50:48.401114+00:00",
-  "total": 1,
+  "updated_at": "2026-12-05T21:43:05.207824+00:00",
+  "total": 0,
   "highlight_count": 0,
   "sources": [
     {
@@ -36,7 +36,7 @@
     {
       "name": "Yonhap 연합뉴스",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -52,17 +52,5 @@
       "error": null
     }
   ],
-  "items": [
-    {
-      "title": "네팔, 'DNA로 신원 파악' 대홍수 희생자 시신 유족에 인도",
-      "link": "https://www.yna.co.kr/view/AKR20261205033200084",
-      "summary": "(하노이=연합뉴스) 박진형 특파원 = 네팔 정부가 지난 8월 대홍수 희생자 신원을 DNA 검사를 통해 파악, 시신을 유족들에게 인도하는 작업에 ...",
-      "source": "Yonhap 연합뉴스",
-      "flag": "🇰🇷",
-      "country": "KR",
-      "highlight": false,
-      "published": "2026-12-05T04:14:55+00:00",
-      "published_ts": 1796444095.0
-    }
-  ]
+  "items": []
 }
