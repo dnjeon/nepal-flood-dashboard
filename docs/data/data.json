@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T02:48:41.058863+00:00",
-  "total": 0,
+  "updated_at": "2026-12-06T10:58:36.186411+00:00",
+  "total": 1,
   "highlight_count": 0,
   "sources": [
     {
@@ -12,7 +12,7 @@
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -52,5 +52,17 @@
       "error": null
     }
   ],
-  "items": []
+  "items": [
+    {
+      "title": "DNA tests identify 13 victims of Bhotekoshi floods, remains handed over to families",
+      "link": "https://english.onlinekhabar.com/dna-victims-bhotekoshi-floods-handed-families.html",
+      "summary": "Kathmandu, December 6 Remains of victims recovered after the Bhotekoshi floods on August 26 have been handed over to their families following DNA identification. A total of 1,445 samples were collected from bodies and human remains recovered from different parts of the country. Of these, 112 had been identified earlier and handed over to their […] The post DNA tests identify 13 victims of Bhotekos",
+      "source": "Online Khabar (EN)",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-12-06T09:13:00+00:00",
+      "published_ts": 1796548380.0
+    }
+  ]
 }
