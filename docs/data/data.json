@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T10:58:36.186411+00:00",
-  "total": 1,
+  "updated_at": "2026-12-06T19:08:58.774812+00:00",
+  "total": 2,
   "highlight_count": 0,
   "sources": [
     {
@@ -18,7 +18,7 @@
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -53,6 +53,17 @@
     }
   ],
   "items": [
+    {
+      "title": "Bhotekoshi floods: Families of 35 missing people declared dead to receive relief aid",
+      "link": "https://risingnepaldaily.com/news/89454",
+      "summary": "Kavrepalanchowk, Dec 6: Relief distribution has begun for families of 35 people from Kavrepalanchowk who went missing in...",
+      "source": "The Rising Nepal",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-12-06T14:02:45+00:00",
+      "published_ts": 1796565765.0
+    },
     {
       "title": "DNA tests identify 13 victims of Bhotekoshi floods, remains handed over to families",
       "link": "https://english.onlinekhabar.com/dna-victims-bhotekoshi-floods-handed-families.html",
