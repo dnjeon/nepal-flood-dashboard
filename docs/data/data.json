@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:11:08.622102+00:00",
+  "updated_at": "2026-12-07T09:54:48.797234+00:00",
   "total": 1,
   "highlight_count": 0,
   "sources": [
@@ -12,7 +12,7 @@
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -48,21 +48,21 @@
     {
       "name": "Al Jazeera",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     }
   ],
   "items": [
     {
-      "title": "DNA tests identify 13 victims of Bhotekoshi floods, remains handed over to families",
-      "link": "https://english.onlinekhabar.com/dna-victims-bhotekoshi-floods-handed-families.html",
-      "summary": "Kathmandu, December 6 Remains of victims recovered after the Bhotekoshi floods on August 26 have been handed over to their families following DNA identification. A total of 1,445 samples were collected from bodies and human remains recovered from different parts of the country. Of these, 112 had been identified earlier and handed over to their […] The post DNA tests identify 13 victims of Bhotekos",
-      "source": "Online Khabar (EN)",
-      "flag": "🇳🇵",
-      "country": "NP",
+      "title": "Nepal flood survivors wait for aid as winter sets in",
+      "link": "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in?traffic_source=rss",
+      "summary": "Nearly 33,000 people were affected and about 7,500 homes were damaged or destroyed in August's devastating flood.",
+      "source": "Al Jazeera",
+      "flag": "🌐",
+      "country": "INTL",
       "highlight": false,
-      "published": "2026-12-06T09:13:00+00:00",
-      "published_ts": 1796548380.0
+      "published": "2026-12-07T09:12:26+00:00",
+      "published_ts": 1796634746.0
     }
   ]
 }
