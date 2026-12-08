@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T08:34:01.562517+00:00",
-  "total": 2,
+  "updated_at": "2026-12-08T20:50:09.670188+00:00",
+  "total": 3,
   "highlight_count": 0,
   "sources": [
     {
@@ -12,14 +12,14 @@
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
       "name": "The Rising Nepal",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "The read operation timed out"
+      "error": null
     },
     {
       "name": "Nepal News",
@@ -53,6 +53,17 @@
     }
   ],
   "items": [
+    {
+      "title": "Govt extends disaster-hit status of 16 local units in 5 districts by 3 months",
+      "link": "https://english.onlinekhabar.com/govt-extends-disaster-hit-status-of-16-local-units-in-5-districts-by-3-months.html",
+      "summary": "Kathmandu, December 8 The government has extended the designation of local units in five districts affected by the Rasuwa Bhotekoshi floods as disaster-hit areas for another three months. The extension was made in accordance with a Cabinet decision, extending the period for local units that had previously been declared disaster-hit areas for three months. The […] The post Govt extends disaster-hit",
+      "source": "Online Khabar (EN)",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-12-08T09:58:39+00:00",
+      "published_ts": 1796723919.0
+    },
     {
       "title": "Nepali glaciologist Mohan Bahadur Chand named in ‘Nature’s 10’ list",
       "link": "https://kathmandupost.com/national/2026/12/07/nepali-glaciologist-mohan-bahadur-chand-named-in-nature-s-10-list",
