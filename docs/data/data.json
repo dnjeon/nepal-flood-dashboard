@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-09T05:10:44.791428+00:00",
-  "total": 1,
+  "updated_at": "2026-12-09T19:03:59.866390+00:00",
+  "total": 0,
   "highlight_count": 0,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -52,17 +52,5 @@
       "error": null
     }
   ],
-  "items": [
-    {
-      "title": "Nepali glaciologist Mohan Bahadur Chand named in ‘Nature’s 10’ list",
-      "link": "https://kathmandupost.com/national/2026/12/07/nepali-glaciologist-mohan-bahadur-chand-named-in-nature-s-10-list",
-      "summary": "The scientific journal recognises the researcher for his work in identifying the cause of the devastating August flood in Rasuwa.",
-      "source": "The Kathmandu Post",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": null,
-      "published_ts": 0
-    }
-  ]
+  "items": []
 }
