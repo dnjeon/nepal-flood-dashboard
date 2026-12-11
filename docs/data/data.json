@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-11T01:38:50.903176+00:00",
-  "total": 1,
+  "updated_at": "2026-12-11T17:08:32.866301+00:00",
+  "total": 3,
   "highlight_count": 0,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -53,6 +53,28 @@
     }
   ],
   "items": [
+    {
+      "title": "Panel Bridge opens over Trishuli River, restoring connectivity after August floods",
+      "link": "https://english.onlinekhabar.com/panel-bridge-opens-over-trishuli-river-restoring-connectivity-after-august-floods.html",
+      "summary": "Nuwakot, December 11 A bridge has been constructed and brought into operation over the Trishuli River for the first time since the devastating Bhotekoshi-Trishuli floods of August 26. A modular panel bridge began operating on Friday, restoring the first road connection across the river, which had swept away 19 motorable bridges in a single disaster. […] The post Panel Bridge opens over Trishuli Ri",
+      "source": "Online Khabar (EN)",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-12-11T10:18:03+00:00",
+      "published_ts": 1796984283.0
+    },
+    {
+      "title": "Bailey bridge reopens Trishuli crossing 108 days after floods",
+      "link": "https://kathmandupost.com/national/2026/12/11/bailey-bridge-reopens-trishuli-crossing-108-days-after-floods",
+      "summary": "The bridge reconnects Dhunge and Trishuli Bazar, restoring road access to communities in Nuwakot, Rasuwa and Dhading.",
+      "source": "The Kathmandu Post",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": null,
+      "published_ts": 0
+    },
     {
       "title": "Indian man arrested over suspected sexual abuse of flood-displaced girls",
       "link": "https://kathmandupost.com/national/2026/12/10/indian-man-arrested-over-suspected-sexual-abuse-of-flood-displaced-girls",
