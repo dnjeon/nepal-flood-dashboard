@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-10T08:14:31.107337+00:00",
+  "updated_at": "2026-12-11T01:38:50.903176+00:00",
   "total": 1,
   "highlight_count": 0,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -54,15 +54,15 @@
   ],
   "items": [
     {
-      "title": "Families of Rasuwagadhi Hydropower employees stage protest demanding insurance and compensation",
-      "link": "https://english.onlinekhabar.com/families-of-rasuwagadhi-hydropower-employees-stage-protest-demanding-insurance-and-compensation.html",
-      "summary": "Kathmandu, December 10 Families of workers and employees of the Rasuwagadhi Hydropower Project who died or went missing in the Bhotekoshi flood have launched a protest demanding compensation and insurance benefits. Family members and relatives of the deceased and missing employees staged a sit-in outside the Rasuwagadhi Hydropower Company’s office at Chilime Tower in Dhumbarahi, […] The post Famil",
-      "source": "Online Khabar (EN)",
+      "title": "Indian man arrested over suspected sexual abuse of flood-displaced girls",
+      "link": "https://kathmandupost.com/national/2026/12/10/indian-man-arrested-over-suspected-sexual-abuse-of-flood-displaced-girls",
+      "summary": "The 52-year-old from Gujarat had been staying at Nilkantha Secondary School’s hostel in Rasuwa’s Uttargaya Rural Municipality under the pretext of offering yoga lessons.",
+      "source": "The Kathmandu Post",
       "flag": "🇳🇵",
       "country": "NP",
       "highlight": false,
-      "published": "2026-12-10T06:30:24+00:00",
-      "published_ts": 1796884224.0
+      "published": null,
+      "published_ts": 0
     }
   ]
 }
