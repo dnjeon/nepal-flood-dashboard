@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-11T17:08:32.866301+00:00",
-  "total": 3,
+  "updated_at": "2026-12-12T08:44:27.145957+00:00",
+  "total": 2,
   "highlight_count": 0,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -68,17 +68,6 @@
       "title": "Bailey bridge reopens Trishuli crossing 108 days after floods",
       "link": "https://kathmandupost.com/national/2026/12/11/bailey-bridge-reopens-trishuli-crossing-108-days-after-floods",
       "summary": "The bridge reconnects Dhunge and Trishuli Bazar, restoring road access to communities in Nuwakot, Rasuwa and Dhading.",
-      "source": "The Kathmandu Post",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": null,
-      "published_ts": 0
-    },
-    {
-      "title": "Indian man arrested over suspected sexual abuse of flood-displaced girls",
-      "link": "https://kathmandupost.com/national/2026/12/10/indian-man-arrested-over-suspected-sexual-abuse-of-flood-displaced-girls",
-      "summary": "The 52-year-old from Gujarat had been staying at Nilkantha Secondary School’s hostel in Rasuwa’s Uttargaya Rural Municipality under the pretext of offering yoga lessons.",
       "source": "The Kathmandu Post",
       "flag": "🇳🇵",
       "country": "NP",
