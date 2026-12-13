@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-12T08:44:27.145957+00:00",
-  "total": 2,
+  "updated_at": "2026-12-13T00:37:30.570717+00:00",
+  "total": 1,
   "highlight_count": 0,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -63,17 +63,6 @@
       "highlight": false,
       "published": "2026-12-11T10:18:03+00:00",
       "published_ts": 1796984283.0
-    },
-    {
-      "title": "Bailey bridge reopens Trishuli crossing 108 days after floods",
-      "link": "https://kathmandupost.com/national/2026/12/11/bailey-bridge-reopens-trishuli-crossing-108-days-after-floods",
-      "summary": "The bridge reconnects Dhunge and Trishuli Bazar, restoring road access to communities in Nuwakot, Rasuwa and Dhading.",
-      "source": "The Kathmandu Post",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": null,
-      "published_ts": 0
     }
   ]
 }
