@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T04:50:06.011491+00:00",
+  "updated_at": "2026-12-14T21:45:09.081887+00:00",
   "total": 2,
   "highlight_count": 0,
   "sources": [
@@ -12,13 +12,13 @@
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
@@ -54,26 +54,26 @@
   ],
   "items": [
     {
-      "title": "Hydro rebuild cost after flood over Rs. 218B",
-      "link": "https://risingnepaldaily.com/news/89747",
-      "summary": "Kathmandu, Dec. 14: The devastating flood that struck the Rasuwa-Bhotekoshi on August 26 has caused massive damage to Ne...",
+      "title": "Minister Badi for integration of resources for post-Bhotekoshi flood recovery",
+      "link": "https://risingnepaldaily.com/news/89770",
+      "summary": "Kathmandu, Dec 14: Minister for Women, Children, Gender and Sexual Minorities and Social Security, Sita Badi, has called...",
       "source": "The Rising Nepal",
       "flag": "🇳🇵",
       "country": "NP",
       "highlight": false,
-      "published": "2026-12-14T03:11:18+00:00",
-      "published_ts": 1797217878.0
+      "published": "2026-12-14T14:34:25+00:00",
+      "published_ts": 1797258865.0
     },
     {
-      "title": "DNA tests identify 30 Bhotekoshi Flood victims as bodies are handed over to families",
-      "link": "https://english.onlinekhabar.com/dna-tests-identify-30-bhotekoshi-flood-victims-as-bodies-are-handed-over-to-families.html",
-      "summary": "Kathmandu, December 13 The bodies of people who died or went missing in the floods that struck the Bhotekoshi area of Rasuwa on August 26 have been handed over to their families after being recovered from various locations. So far, the identities of 30 bodies have been established through DNA testing, and they have been […] The post DNA tests identify 30 Bhotekoshi Flood victims as bodies are hand",
-      "source": "Online Khabar (EN)",
+      "title": "PDNA on Bhotekoshi flash flood: Rs 472.66 billion incurred in loss and damages",
+      "link": "https://risingnepaldaily.com/news/89762",
+      "summary": "Kathmandu, Dec 14: The national planning commission has unveiled a post disaster needs assessment (PDNA), stating that N...",
+      "source": "The Rising Nepal",
       "flag": "🇳🇵",
       "country": "NP",
       "highlight": false,
-      "published": "2026-12-13T11:36:00+00:00",
-      "published_ts": 1797161760.0
+      "published": "2026-12-14T11:26:08+00:00",
+      "published_ts": 1797247568.0
     }
   ]
 }
