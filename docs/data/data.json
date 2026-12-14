@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T13:52:02.880764+00:00",
-  "total": 3,
+  "updated_at": "2026-12-14T04:50:06.011491+00:00",
+  "total": 2,
   "highlight_count": 0,
   "sources": [
     {
@@ -18,7 +18,7 @@
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -54,6 +54,17 @@
   ],
   "items": [
     {
+      "title": "Hydro rebuild cost after flood over Rs. 218B",
+      "link": "https://risingnepaldaily.com/news/89747",
+      "summary": "Kathmandu, Dec. 14: The devastating flood that struck the Rasuwa-Bhotekoshi on August 26 has caused massive damage to Ne...",
+      "source": "The Rising Nepal",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-12-14T03:11:18+00:00",
+      "published_ts": 1797217878.0
+    },
+    {
       "title": "DNA tests identify 30 Bhotekoshi Flood victims as bodies are handed over to families",
       "link": "https://english.onlinekhabar.com/dna-tests-identify-30-bhotekoshi-flood-victims-as-bodies-are-handed-over-to-families.html",
       "summary": "Kathmandu, December 13 The bodies of people who died or went missing in the floods that struck the Bhotekoshi area of Rasuwa on August 26 have been handed over to their families after being recovered from various locations. So far, the identities of 30 bodies have been established through DNA testing, and they have been […] The post DNA tests identify 30 Bhotekoshi Flood victims as bodies are hand",
@@ -63,28 +74,6 @@
       "highlight": false,
       "published": "2026-12-13T11:36:00+00:00",
       "published_ts": 1797161760.0
-    },
-    {
-      "title": "Minister Chaudhary interacts with floods survivors in Rasuwa",
-      "link": "https://risingnepaldaily.com/news/89719",
-      "summary": "Rasuwa, Dec 13: Minister for Agriculture, Forest and Environment, Gita Chaudhary interacted with those affected by the f...",
-      "source": "The Rising Nepal",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": "2026-12-13T09:00:00+00:00",
-      "published_ts": 1797152400.0
-    },
-    {
-      "title": "15 injured in Tokha-Chhahare road accident",
-      "link": "https://risingnepaldaily.com/news/89717",
-      "summary": "Trishuli (Nuwakot), Dec 13: Fifteen people were injured when a passenger bus met with an accident today near Bohore stre...",
-      "source": "The Rising Nepal",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": "2026-12-13T05:57:12+00:00",
-      "published_ts": 1797141432.0
     }
   ]
 }
