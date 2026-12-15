@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-14T21:45:09.081887+00:00",
-  "total": 2,
+  "updated_at": "2026-12-15T15:47:02.384791+00:00",
+  "total": 3,
   "highlight_count": 0,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 0,
+      "count": 2,
       "error": null
     },
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 2,
+      "count": 0,
       "error": null
     },
     {
@@ -54,26 +54,37 @@
   ],
   "items": [
     {
-      "title": "Minister Badi for integration of resources for post-Bhotekoshi flood recovery",
-      "link": "https://risingnepaldaily.com/news/89770",
-      "summary": "Kathmandu, Dec 14: Minister for Women, Children, Gender and Sexual Minorities and Social Security, Sita Badi, has called...",
-      "source": "The Rising Nepal",
+      "title": "MP Acharya urges government to finalise new Rasuwagadhi border crossing and highway alignment",
+      "link": "https://english.onlinekhabar.com/mp-acharya-urges-government-to-finalise-new-rasuwagadhi-border-crossing-and-highway-alignment.html",
+      "summary": "Kathmandu, December 15 Rasuwa lawmaker Mohan Acharya has drawn the government’s attention to delays in the reconstruction and rehabilitation of areas affected by the August 26 Bhotekoshi-Trishuli floods, which caused extensive damage to lives, infrastructure and the economy of Rasuwa district. He has called on the government to immediately decide on the new location of […] The post MP Acharya urge",
+      "source": "Online Khabar (EN)",
       "flag": "🇳🇵",
       "country": "NP",
       "highlight": false,
-      "published": "2026-12-14T14:34:25+00:00",
-      "published_ts": 1797258865.0
+      "published": "2026-12-15T08:10:23+00:00",
+      "published_ts": 1797322223.0
     },
     {
-      "title": "PDNA on Bhotekoshi flash flood: Rs 472.66 billion incurred in loss and damages",
-      "link": "https://risingnepaldaily.com/news/89762",
-      "summary": "Kathmandu, Dec 14: The national planning commission has unveiled a post disaster needs assessment (PDNA), stating that N...",
-      "source": "The Rising Nepal",
+      "title": "Timure Health Post resumes services",
+      "link": "https://english.onlinekhabar.com/timure-health-post-resumes-services.html",
+      "summary": "Rasuwa, December 15 The Timure Health Post, which was damaged by the Bhotekoshi floods on August 26, has resumed services through a temporary arrangement. The health post has been relocated to Khaidi in Gosaikunda Rural Municipality-2. According to Bimal Ghimire, chief of the municipality’s Health Section, health services have resumed at the temporary facility. Basic […] The post Timure Health Pos",
+      "source": "Online Khabar (EN)",
       "flag": "🇳🇵",
       "country": "NP",
       "highlight": false,
-      "published": "2026-12-14T11:26:08+00:00",
-      "published_ts": 1797247568.0
+      "published": "2026-12-15T07:39:46+00:00",
+      "published_ts": 1797320386.0
+    },
+    {
+      "title": "Three months after Bhotekoshi floods, families face a winter in makeshift shelters",
+      "link": "https://kathmandupost.com/national/2026/12/15/three-months-after-bhotekoshi-floods-families-face-a-winter-in-makeshift-shelters",
+      "summary": "Pregnant women, new mothers, children, and elderly people are among those enduring harsh conditions in temporary shelters as thousands await permanent homes.",
+      "source": "The Kathmandu Post",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": null,
+      "published_ts": 0
     }
   ]
 }
