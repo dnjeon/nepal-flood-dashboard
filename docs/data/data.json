@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16T07:31:08.102830+00:00",
-  "total": 0,
+  "updated_at": "2026-12-16T18:21:07.490322+00:00",
+  "total": 2,
   "highlight_count": 0,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -36,7 +36,7 @@
     {
       "name": "Yonhap 연합뉴스",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -52,5 +52,28 @@
       "error": null
     }
   ],
-  "items": []
+  "items": [
+    {
+      "title": "이스라엘군 오발로 시리아 유엔시설 피격…네팔 대원 2명 사망(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261217000751079",
+      "summary": "(카이로=연합뉴스) 김상훈 특파원 = 이스라엘군의 포탄 오발로 시리아 남부 완충지대 내 유엔 시설이 피격돼 네팔 출신 유엔 요원 2명이 숨지고 ...",
+      "source": "Yonhap 연합뉴스",
+      "flag": "🇰🇷",
+      "country": "KR",
+      "highlight": false,
+      "published": "2026-12-16T16:08:45+00:00",
+      "published_ts": 1797437325.0
+    },
+    {
+      "title": "Flood takes husband, accident takes away mother’s livelihood",
+      "link": "https://kathmandupost.com/national/2026/12/16/flood-takes-husband-accident-takes-away-mother-s-livelihood",
+      "summary": "With her husband missing in Bhotekoshi flood and a leg injury keeping her from work, Dropati Kumari Sada struggles to feed her three children, pay rent and send them to school.",
+      "source": "The Kathmandu Post",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": null,
+      "published_ts": 0
+    }
+  ]
 }
