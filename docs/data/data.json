@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-17T06:27:40.627363+00:00",
-  "total": 2,
+  "updated_at": "2026-12-17T13:39:33.459901+00:00",
+  "total": 4,
   "highlight_count": 0,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null
     },
     {
@@ -18,7 +18,7 @@
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -53,6 +53,28 @@
     }
   ],
   "items": [
+    {
+      "title": "UNICEF supports measles-rubella vaccination campaign to protect children in Nepal's flood-affected districts",
+      "link": "https://risingnepaldaily.com/news/89890",
+      "summary": "Kathmandu, Dec 17: A measles-rubella vaccination campaign began today in Rasuwa district to protect children following t...",
+      "source": "The Rising Nepal",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-12-17T10:15:27+00:00",
+      "published_ts": 1797502527.0
+    },
+    {
+      "title": "Dropati Kumari’s three children return to school after three months",
+      "link": "https://kathmandupost.com/national/2026/12/17/dropati-kumari-s-three-children-return-to-school-after-three-months",
+      "summary": "Their father went missing in the Bhotekoshi flood, while their mother’s injury and financial hardship forced them to stay home.",
+      "source": "The Kathmandu Post",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": null,
+      "published_ts": 0
+    },
     {
       "title": "Tatopani border crossing remains shut despite scheduled reopening",
       "link": "https://kathmandupost.com/national/2026/12/17/tatopani-border-crossing-remains-shut-despite-scheduled-reopening",
