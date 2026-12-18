@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18T14:03:47.416057+00:00",
-  "total": 2,
+  "updated_at": "2026-12-18T18:49:29.895381+00:00",
+  "total": 1,
   "highlight_count": 0,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -57,17 +57,6 @@
       "title": "Human skeletal remains found at 15 sites during flood cleanup",
       "link": "https://kathmandupost.com/national/2026/12/18/human-skeletal-remains-found-at-15-sites-during-flood-cleanup",
       "summary": "Workers came across the remains while collecting livestock carcasses from areas hit by Bhotekoshi floods in four districts.",
-      "source": "The Kathmandu Post",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": null,
-      "published_ts": 0
-    },
-    {
-      "title": "Dropati Kumari’s three children return to school after three months",
-      "link": "https://kathmandupost.com/national/2026/12/17/dropati-kumari-s-three-children-return-to-school-after-three-months",
-      "summary": "Their father went missing in the Bhotekoshi flood, while their mother’s injury and financial hardship forced them to stay home.",
       "source": "The Kathmandu Post",
       "flag": "🇳🇵",
       "country": "NP",
