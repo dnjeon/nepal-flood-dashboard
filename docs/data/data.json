@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T22:29:38.628213+00:00",
-  "total": 4,
+  "updated_at": "2026-12-18T01:41:32.381348+00:00",
+  "total": 3,
   "highlight_count": 0,
   "sources": [
     {
@@ -18,7 +18,7 @@
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -53,17 +53,6 @@
     }
   ],
   "items": [
-    {
-      "title": "UNICEF supports measles-rubella vaccination campaign to protect children in Nepal's flood-affected districts",
-      "link": "https://risingnepaldaily.com/news/89890",
-      "summary": "Kathmandu, Dec 17: A measles-rubella vaccination campaign began today in Rasuwa district to protect children following t...",
-      "source": "The Rising Nepal",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": "2026-12-17T10:15:27+00:00",
-      "published_ts": 1797502527.0
-    },
     {
       "title": "Dropati Kumari’s three children return to school after three months",
       "link": "https://kathmandupost.com/national/2026/12/17/dropati-kumari-s-three-children-return-to-school-after-three-months",
