@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:41:32.381348+00:00",
+  "updated_at": "2026-12-18T07:18:11.544542+00:00",
   "total": 3,
   "highlight_count": 0,
   "sources": [
@@ -54,6 +54,17 @@
   ],
   "items": [
     {
+      "title": "Human skeletal remains found at 15 sites during flood cleanup",
+      "link": "https://kathmandupost.com/national/2026/12/18/human-skeletal-remains-found-at-15-sites-during-flood-cleanup",
+      "summary": "Workers came across the remains while collecting livestock carcasses from areas hit by Bhotekoshi floods in four districts.",
+      "source": "The Kathmandu Post",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": null,
+      "published_ts": 0
+    },
+    {
       "title": "Dropati Kumari’s three children return to school after three months",
       "link": "https://kathmandupost.com/national/2026/12/17/dropati-kumari-s-three-children-return-to-school-after-three-months",
       "summary": "Their father went missing in the Bhotekoshi flood, while their mother’s injury and financial hardship forced them to stay home.",
@@ -68,17 +79,6 @@
       "title": "Tatopani border crossing remains shut despite scheduled reopening",
       "link": "https://kathmandupost.com/national/2026/12/17/tatopani-border-crossing-remains-shut-despite-scheduled-reopening",
       "summary": "The failure to reopen the crossing as announced has frustrated border residents and traders, raising questions over Nepal-China coordination as the Rasuwagadhi route remains closed.",
-      "source": "The Kathmandu Post",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": null,
-      "published_ts": 0
-    },
-    {
-      "title": "Flood takes husband, accident takes away mother’s livelihood",
-      "link": "https://kathmandupost.com/national/2026/12/16/flood-takes-husband-accident-takes-away-mother-s-livelihood",
-      "summary": "With her husband missing in Bhotekoshi flood and a leg injury keeping her from work, Dropati Kumari Sada struggles to feed her three children, pay rent and send them to school.",
       "source": "The Kathmandu Post",
       "flag": "🇳🇵",
       "country": "NP",
