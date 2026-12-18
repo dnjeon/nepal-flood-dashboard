@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18T07:18:11.544542+00:00",
-  "total": 3,
+  "updated_at": "2026-12-18T14:03:47.416057+00:00",
+  "total": 2,
   "highlight_count": 0,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null
     },
     {
@@ -68,17 +68,6 @@
       "title": "Dropati Kumari’s three children return to school after three months",
       "link": "https://kathmandupost.com/national/2026/12/17/dropati-kumari-s-three-children-return-to-school-after-three-months",
       "summary": "Their father went missing in the Bhotekoshi flood, while their mother’s injury and financial hardship forced them to stay home.",
-      "source": "The Kathmandu Post",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": null,
-      "published_ts": 0
-    },
-    {
-      "title": "Tatopani border crossing remains shut despite scheduled reopening",
-      "link": "https://kathmandupost.com/national/2026/12/17/tatopani-border-crossing-remains-shut-despite-scheduled-reopening",
-      "summary": "The failure to reopen the crossing as announced has frustrated border residents and traders, raising questions over Nepal-China coordination as the Rasuwagadhi route remains closed.",
       "source": "The Kathmandu Post",
       "flag": "🇳🇵",
       "country": "NP",
