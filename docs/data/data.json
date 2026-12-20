@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-20T07:59:56.821946+00:00",
-  "total": 2,
+  "updated_at": "2026-12-20T14:20:09.920947+00:00",
+  "total": 1,
   "highlight_count": 0,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -54,26 +54,15 @@
   ],
   "items": [
     {
-      "title": "Assessing the APF’s role in the Bhotekoshi disaster",
-      "link": "https://english.onlinekhabar.com/apfs-role-in-the-bhotekoshi-disaster.html",
-      "summary": "Just before 0830 hours on August 26, it seemed a normal day, with clear skies and a gentle sun spreading its golden rays across the foothills of Rasuwa. Uphill at Timure, Rasuwa (145 km north of Kathmandu) near the Nepal-China Border, where a border Outpost of the Armed Police Force, Nepal, stands, a routine morning […] The post Assessing the APF’s role in the Bhotekoshi disaster appeared first on",
-      "source": "Online Khabar (EN)",
+      "title": "Rs 285.3 million released for distributing relief to Bhote Koshi flood survivors",
+      "link": "https://risingnepaldaily.com/news/89989",
+      "summary": "Kathmandu, Dec 20: The government has released Rs 285.3 million for the distribution of 'warmth relief' to 2,853 familie...",
+      "source": "The Rising Nepal",
       "flag": "🇳🇵",
       "country": "NP",
       "highlight": false,
-      "published": "2026-12-20T07:42:02+00:00",
-      "published_ts": 1797752522.0
-    },
-    {
-      "title": "How Nepal is vulnerable to cognitive warfare",
-      "link": "https://kathmandupost.com/columns/2026/12/19/how-nepal-is-vulnerable-to-cognitive-warfare",
-      "summary": "From fake videos in the Gen Z protests to AI clips in the Bhotekoshi floods, manipulated content is straining Nepal’s social fabric.",
-      "source": "The Kathmandu Post",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": null,
-      "published_ts": 0
+      "published": "2026-12-20T11:13:26+00:00",
+      "published_ts": 1797765206.0
     }
   ]
 }
