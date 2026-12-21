@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T21:55:52.651306+00:00",
-  "total": 1,
+  "updated_at": "2026-12-21T00:55:17.219584+00:00",
+  "total": 0,
   "highlight_count": 0,
   "sources": [
     {
@@ -18,7 +18,7 @@
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -52,17 +52,5 @@
       "error": null
     }
   ],
-  "items": [
-    {
-      "title": "Rs 285.3 million released for distributing relief to Bhote Koshi flood survivors",
-      "link": "https://risingnepaldaily.com/news/89989",
-      "summary": "Kathmandu, Dec 20: The government has released Rs 285.3 million for the distribution of 'warmth relief' to 2,853 familie...",
-      "source": "The Rising Nepal",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": "2026-12-20T11:13:26+00:00",
-      "published_ts": 1797765206.0
-    }
-  ]
+  "items": []
 }
