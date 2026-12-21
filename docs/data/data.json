@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T16:38:55.047252+00:00",
-  "total": 1,
+  "updated_at": "2026-12-21T23:15:52.829121+00:00",
+  "total": 0,
   "highlight_count": 0,
   "sources": [
     {
@@ -17,9 +17,9 @@
     },
     {
       "name": "The Rising Nepal",
-      "ok": true,
-      "count": 1,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "timed out"
     },
     {
       "name": "Nepal News",
@@ -52,17 +52,5 @@
       "error": null
     }
   ],
-  "items": [
-    {
-      "title": "Bhotekoshi flood: Govt. stresses on relief, rehabilitation",
-      "link": "https://risingnepaldaily.com/news/90038",
-      "summary": "Kathmandu, Dec 21: The government has shared that different programmes of relief and rehabilitation are being implemente...",
-      "source": "The Rising Nepal",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": "2026-12-21T13:54:27+00:00",
-      "published_ts": 1797861267.0
-    }
-  ]
+  "items": []
 }
