@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T03:57:59.882469+00:00",
-  "total": 3,
+  "updated_at": "2026-12-22T11:13:15.990562+00:00",
+  "total": 2,
   "highlight_count": 0,
   "sources": [
     {
@@ -18,7 +18,7 @@
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -53,17 +53,6 @@
     }
   ],
   "items": [
-    {
-      "title": "Bhotekoshi flood: Govt. stresses on relief, rehabilitation",
-      "link": "https://risingnepaldaily.com/news/90038",
-      "summary": "Kathmandu, Dec 21: The government has shared that different programmes of relief and rehabilitation are being implemente...",
-      "source": "The Rising Nepal",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": "2026-12-21T13:54:27+00:00",
-      "published_ts": 1797861267.0
-    },
     {
       "title": "Bhotekoshi flood survivors need a resettlement deadline before winter deepens",
       "link": "https://kathmandupost.com/editorial/2026/12/22/bhotekoshi-flood-survivors-need-a-resettlement-deadline-before-winter-deepens",
