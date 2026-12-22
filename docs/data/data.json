@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-21T23:15:52.829121+00:00",
-  "total": 0,
+  "updated_at": "2026-12-22T03:57:59.882469+00:00",
+  "total": 3,
   "highlight_count": 0,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 0,
+      "count": 2,
       "error": null
     },
     {
@@ -17,9 +17,9 @@
     },
     {
       "name": "The Rising Nepal",
-      "ok": false,
-      "count": 0,
-      "error": "timed out"
+      "ok": true,
+      "count": 1,
+      "error": null
     },
     {
       "name": "Nepal News",
@@ -52,5 +52,39 @@
       "error": null
     }
   ],
-  "items": []
+  "items": [
+    {
+      "title": "Bhotekoshi flood: Govt. stresses on relief, rehabilitation",
+      "link": "https://risingnepaldaily.com/news/90038",
+      "summary": "Kathmandu, Dec 21: The government has shared that different programmes of relief and rehabilitation are being implemente...",
+      "source": "The Rising Nepal",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-12-21T13:54:27+00:00",
+      "published_ts": 1797861267.0
+    },
+    {
+      "title": "Bhotekoshi flood survivors need a resettlement deadline before winter deepens",
+      "link": "https://kathmandupost.com/editorial/2026/12/22/bhotekoshi-flood-survivors-need-a-resettlement-deadline-before-winter-deepens",
+      "summary": "Months of delay, not the lure of relief, have left families in tents beside their ruined homes.",
+      "source": "The Kathmandu Post",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": null,
+      "published_ts": 0
+    },
+    {
+      "title": "DNA tests help identify 54 Bhotekoshi victims",
+      "link": "https://kathmandupost.com/health/2026/12/21/dna-tests-help-identify-54-bhotekoshi-victims",
+      "summary": "Following the August 26 floods, 1,445 samples were collected from bodies recovered along riverbanks in different districts. Blood samples were also collected from 2,111 family members of missing people.",
+      "source": "The Kathmandu Post",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": null,
+      "published_ts": 0
+    }
+  ]
 }
