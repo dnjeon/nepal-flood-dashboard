@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T11:13:15.990562+00:00",
-  "total": 2,
+  "updated_at": "2026-12-22T18:00:27.990387+00:00",
+  "total": 4,
   "highlight_count": 0,
   "sources": [
     {
@@ -12,13 +12,13 @@
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -54,9 +54,31 @@
   ],
   "items": [
     {
-      "title": "Bhotekoshi flood survivors need a resettlement deadline before winter deepens",
-      "link": "https://kathmandupost.com/editorial/2026/12/22/bhotekoshi-flood-survivors-need-a-resettlement-deadline-before-winter-deepens",
-      "summary": "Months of delay, not the lure of relief, have left families in tents beside their ruined homes.",
+      "title": "Govt. to carry out permanent resettlement of flood survivors",
+      "link": "https://risingnepaldaily.com/news/90080",
+      "summary": "Kathmandu, Dec 22: The government has decided to resettle flood survivors from Rasuwa and Nuwakot by providing them with...",
+      "source": "The Rising Nepal",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-12-22T14:18:10+00:00",
+      "published_ts": 1797949090.0
+    },
+    {
+      "title": "Govt to use public and private land to resettle Rasuwa, Nuwakot flood victims",
+      "link": "https://english.onlinekhabar.com/govt-public-private-land-flood-victims.html",
+      "summary": "Kathmandu, December 22 The government has approved land arrangements for the permanent resettlement of people displaced by floods in Rasuwa and Nuwakot districts. The decisions were taken at a Cabinet meeting held at the Office of the Prime Minister and Council of Ministers in Singha Durbar on Tuesday afternoon. Communications Minister Bikram Timilsina made the […] The post Govt to use public and ",
+      "source": "Online Khabar (EN)",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-12-22T12:38:21+00:00",
+      "published_ts": 1797943101.0
+    },
+    {
+      "title": "Cabinet approves use of government and NEA land to resettle flood-displaced families",
+      "link": "https://kathmandupost.com/national/2026/12/22/cabinet-approves-use-of-government-and-nea-land-to-resettle-flood-displaced-families",
+      "summary": "Private land acquisition and use of forest areas also approved for permanent resettlement in Rasuwa and Nuwakot.",
       "source": "The Kathmandu Post",
       "flag": "🇳🇵",
       "country": "NP",
@@ -65,9 +87,9 @@
       "published_ts": 0
     },
     {
-      "title": "DNA tests help identify 54 Bhotekoshi victims",
-      "link": "https://kathmandupost.com/health/2026/12/21/dna-tests-help-identify-54-bhotekoshi-victims",
-      "summary": "Following the August 26 floods, 1,445 samples were collected from bodies recovered along riverbanks in different districts. Blood samples were also collected from 2,111 family members of missing people.",
+      "title": "Bhotekoshi flood survivors need a resettlement deadline before winter deepens",
+      "link": "https://kathmandupost.com/editorial/2026/12/22/bhotekoshi-flood-survivors-need-a-resettlement-deadline-before-winter-deepens",
+      "summary": "Months of delay, not the lure of relief, have left families in tents beside their ruined homes.",
       "source": "The Kathmandu Post",
       "flag": "🇳🇵",
       "country": "NP",
