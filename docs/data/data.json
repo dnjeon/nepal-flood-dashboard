@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T22:58:26.673815+00:00",
-  "total": 4,
+  "updated_at": "2026-12-23T03:12:24.656940+00:00",
+  "total": 3,
   "highlight_count": 0,
   "sources": [
     {
@@ -18,7 +18,7 @@
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -54,17 +54,6 @@
   ],
   "items": [
     {
-      "title": "Govt. to carry out permanent resettlement of flood survivors",
-      "link": "https://risingnepaldaily.com/news/90080",
-      "summary": "Kathmandu, Dec 22: The government has decided to resettle flood survivors from Rasuwa and Nuwakot by providing them with...",
-      "source": "The Rising Nepal",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": "2026-12-22T14:18:10+00:00",
-      "published_ts": 1797949090.0
-    },
-    {
       "title": "Govt to use public and private land to resettle Rasuwa, Nuwakot flood victims",
       "link": "https://english.onlinekhabar.com/govt-public-private-land-flood-victims.html",
       "summary": "Kathmandu, December 22 The government has approved land arrangements for the permanent resettlement of people displaced by floods in Rasuwa and Nuwakot districts. The decisions were taken at a Cabinet meeting held at the Office of the Prime Minister and Council of Ministers in Singha Durbar on Tuesday afternoon. Communications Minister Bikram Timilsina made the […] The post Govt to use public and ",
@@ -76,9 +65,9 @@
       "published_ts": 1797943101.0
     },
     {
-      "title": "Cabinet approves use of government and NEA land to resettle flood-displaced families",
-      "link": "https://kathmandupost.com/national/2026/12/22/cabinet-approves-use-of-government-and-nea-land-to-resettle-flood-displaced-families",
-      "summary": "Private land acquisition and use of forest areas also approved for permanent resettlement in Rasuwa and Nuwakot.",
+      "title": "Bhotekoshi flood survivors evicted from temporary shelter in Nuwakot",
+      "link": "https://kathmandupost.com/national/2026/12/23/bhotekoshi-flood-survivors-evicted-from-temporary-shelter-in-nuwakot",
+      "summary": "Police threaten to demolish tents and deny relief and rental assistance unless displaced families leave camps.",
       "source": "The Kathmandu Post",
       "flag": "🇳🇵",
       "country": "NP",
@@ -87,9 +76,9 @@
       "published_ts": 0
     },
     {
-      "title": "Bhotekoshi flood survivors need a resettlement deadline before winter deepens",
-      "link": "https://kathmandupost.com/editorial/2026/12/22/bhotekoshi-flood-survivors-need-a-resettlement-deadline-before-winter-deepens",
-      "summary": "Months of delay, not the lure of relief, have left families in tents beside their ruined homes.",
+      "title": "Cabinet approves use of government and NEA land to resettle flood-displaced families",
+      "link": "https://kathmandupost.com/national/2026/12/22/cabinet-approves-use-of-government-and-nea-land-to-resettle-flood-displaced-families",
+      "summary": "Private land acquisition and use of forest areas also approved for permanent resettlement in Rasuwa and Nuwakot.",
       "source": "The Kathmandu Post",
       "flag": "🇳🇵",
       "country": "NP",
