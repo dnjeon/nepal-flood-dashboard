@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T16:38:09.695081+00:00",
-  "total": 2,
+  "updated_at": "2026-12-24T21:31:46.396876+00:00",
+  "total": 1,
   "highlight_count": 0,
   "sources": [
     {
@@ -48,22 +48,11 @@
     {
       "name": "Al Jazeera",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     }
   ],
   "items": [
-    {
-      "title": "Death toll from Nepal flood disaster rises to 4,568",
-      "link": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
-      "summary": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
-      "source": "Al Jazeera",
-      "flag": "🌐",
-      "country": "INTL",
-      "highlight": false,
-      "published": "2026-12-24T08:57:40+00:00",
-      "published_ts": 1798102660.0
-    },
     {
       "title": "China ‘committed’ to Kerung-Kathmandu railway despite Bhotekoshi floods",
       "link": "https://kathmandupost.com/national/2026/12/24/china-committed-to-kerung-kathmandu-railway-despite-bhotekoshi-floods",
