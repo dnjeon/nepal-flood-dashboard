@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T02:31:06.502053+00:00",
-  "total": 0,
+  "updated_at": "2026-12-24T09:18:08.109165+00:00",
+  "total": 5,
   "highlight_count": 0,
   "sources": [
     {
@@ -12,13 +12,13 @@
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 0,
+      "count": 2,
       "error": null
     },
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 0,
+      "count": 2,
       "error": null
     },
     {
@@ -48,9 +48,65 @@
     {
       "name": "Al Jazeera",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     }
   ],
-  "items": []
+  "items": [
+    {
+      "title": "Death toll from Nepal flood disaster rises to 4,568",
+      "link": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+      "summary": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
+      "source": "Al Jazeera",
+      "flag": "🌐",
+      "country": "INTL",
+      "highlight": false,
+      "published": "2026-12-24T08:57:40+00:00",
+      "published_ts": 1798102660.0
+    },
+    {
+      "title": "Home Secretary claims no delay in relief distribution to flood and landslide victims",
+      "link": "https://english.onlinekhabar.com/home-secretary-no-delay-relief-distribution.html",
+      "summary": "Kathmandu, December 24 Home Secretary Kedarnath Sharma has claimed that there has been no delay in distributing relief to people affected by floods and landslides, saying funds have already reached local governments. Speaking at a meeting of the Parliamentary Special Committee on Climate Change Impacts in the Himalayas, Climate Justice and the Bhotekoshi-Trishuli Disaster on […] The post Home Secr",
+      "source": "Online Khabar (EN)",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-12-24T08:29:38+00:00",
+      "published_ts": 1798100978.0
+    },
+    {
+      "title": "Home Minister directs authorities to develop integrated township plan for Bhotekoshi displaced community",
+      "link": "https://risingnepaldaily.com/news/90163",
+      "summary": "Kathmandu, Dec 24: Home Minister Sudan Gurung has directed concerned authorities to develop an integrated township for p...",
+      "source": "The Rising Nepal",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-12-24T08:23:22+00:00",
+      "published_ts": 1798100602.0
+    },
+    {
+      "title": "Home Minister directs authorities to prepare integrated township plan for Bhotekoshi flood-displaced people",
+      "link": "https://english.onlinekhabar.com/integrated-township-plan-bhotekoshi.html",
+      "summary": "Kathmandu, December 24 Home Minister Sudan Gurung has directed concerned authorities to prepare an integrated township development plan for people displaced by the Bhotekoshi floods, with an emphasis on protecting their social and cultural identities. Speaking at an inter-ministerial meeting at the Ministry of Home Affairs on Thursday, Gurung said rehabilitation should not be limited […] The post ",
+      "source": "Online Khabar (EN)",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-12-24T08:17:07+00:00",
+      "published_ts": 1798100227.0
+    },
+    {
+      "title": "Bhotekoshi mudslide: Officials to handover 13 dead bodies recovered in Chitwan",
+      "link": "https://risingnepaldaily.com/news/90158",
+      "summary": "Chitwan, Dec 24: Thirteen dead bodies recovered in Chitwan district after being swept downstream by floods in the Bhotek...",
+      "source": "The Rising Nepal",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-12-24T05:18:31+00:00",
+      "published_ts": 1798089511.0
+    }
+  ]
 }
