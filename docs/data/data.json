@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-25T08:10:05.250148+00:00",
-  "total": 4,
+  "updated_at": "2026-12-25T15:43:07.404060+00:00",
+  "total": 2,
   "highlight_count": 0,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -54,42 +54,20 @@
   ],
   "items": [
     {
-      "title": "Government secures Rs 240 billion for post-disaster reconstruction",
-      "link": "https://english.onlinekhabar.com/government-secures-rs-240-billion.html",
-      "summary": "Kathmandu, December 25 The government has secured around Rs 250 billion to speed up recovery from the recent floods and rain-induced disasters. The funds will go towards restoring damaged infrastructure, providing safe housing and livelihoods for affected people and reviving economic activity. The plan covers areas hit by disasters in the Rasuwa-Bhotekoshi-Trishuli, Kali Gandaki and […] The post G",
-      "source": "Online Khabar (EN)",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": "2026-12-25T07:26:28+00:00",
-      "published_ts": 1798183588.0
-    },
-    {
-      "title": "13 bodies of Bhotekoshi flood victims handed over",
-      "link": "https://risingnepaldaily.com/news/90200",
-      "summary": "By Our Correspondent,Chitwan, Dec. 25: The bodies of 13 people who died in the Bhotekoshi flood and were later recovered...",
+      "title": "Bhotekoshi floods: 23 remains of deceased handed over to families.",
+      "link": "https://risingnepaldaily.com/news/90223",
+      "summary": "Chitwan, Dec 25: Twenty-three human remains of those who died in the August 26 Bhotekoshi-Trishuli river system floods h...",
       "source": "The Rising Nepal",
       "flag": "🇳🇵",
       "country": "NP",
       "highlight": false,
-      "published": "2026-12-25T05:11:39+00:00",
-      "published_ts": 1798175499.0
+      "published": "2026-12-25T12:04:23+00:00",
+      "published_ts": 1798200263.0
     },
     {
       "title": "Families claim remains of Bhotekoshi flood victims after DNA identification",
       "link": "https://kathmandupost.com/national/2026/12/25/families-claim-remains-of-bhotekoshi-flood-victims-after-dna-identification",
       "summary": "Some had already performed the last rites for relatives missing since the August 26 floods before learning, a month later, that their bodies had been identified in Chitwan.",
-      "source": "The Kathmandu Post",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": null,
-      "published_ts": 0
-    },
-    {
-      "title": "China ‘committed’ to Kerung-Kathmandu railway despite Bhotekoshi floods",
-      "link": "https://kathmandupost.com/national/2026/12/24/china-committed-to-kerung-kathmandu-railway-despite-bhotekoshi-floods",
-      "summary": "The proposed Rs400 billion project is seen as a strategic investment, but its financing model and cost-sharing arrangements have yet to be worked out.",
       "source": "The Kathmandu Post",
       "flag": "🇳🇵",
       "country": "NP",
