@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T00:54:17.976400+00:00",
-  "total": 2,
+  "updated_at": "2026-12-26T06:58:48.732958+00:00",
+  "total": 1,
   "highlight_count": 0,
   "sources": [
     {
@@ -18,7 +18,7 @@
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -53,17 +53,6 @@
     }
   ],
   "items": [
-    {
-      "title": "Bhotekoshi floods: 23 remains of deceased handed over to families.",
-      "link": "https://risingnepaldaily.com/news/90223",
-      "summary": "Chitwan, Dec 25: Twenty-three human remains of those who died in the August 26 Bhotekoshi-Trishuli river system floods h...",
-      "source": "The Rising Nepal",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": "2026-12-25T12:04:23+00:00",
-      "published_ts": 1798200263.0
-    },
     {
       "title": "Families claim remains of Bhotekoshi flood victims after DNA identification",
       "link": "https://kathmandupost.com/national/2026/12/25/families-claim-remains-of-bhotekoshi-flood-victims-after-dna-identification",
