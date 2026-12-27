@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-26T22:29:39.613802+00:00",
-  "total": 1,
+  "updated_at": "2026-12-27T01:50:18.412005+00:00",
+  "total": 0,
   "highlight_count": 0,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -52,17 +52,5 @@
       "error": null
     }
   ],
-  "items": [
-    {
-      "title": "Families claim remains of Bhotekoshi flood victims after DNA identification",
-      "link": "https://kathmandupost.com/national/2026/12/25/families-claim-remains-of-bhotekoshi-flood-victims-after-dna-identification",
-      "summary": "Some had already performed the last rites for relatives missing since the August 26 floods before learning, a month later, that their bodies had been identified in Chitwan.",
-      "source": "The Kathmandu Post",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": null,
-      "published_ts": 0
-    }
-  ]
+  "items": []
 }
