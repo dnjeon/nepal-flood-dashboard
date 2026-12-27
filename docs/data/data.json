@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T07:52:14.432962+00:00",
-  "total": 1,
+  "updated_at": "2026-12-27T15:04:23.013760+00:00",
+  "total": 2,
   "highlight_count": 0,
   "sources": [
     {
@@ -36,7 +36,7 @@
     {
       "name": "Yonhap 연합뉴스",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -53,6 +53,17 @@
     }
   ],
   "items": [
+    {
+      "title": "네팔 산악지대서 헬기 추락…수력발전소 공사장 직원등 4명 사망",
+      "link": "https://www.yna.co.kr/view/AKR20261227059800084",
+      "summary": "(하노이=연합뉴스) 박진형 특파원 = 27일(현지시간) 오전 10시 15분께 네팔 북동부 바그마티주의 산악지대인 돌라카 지역에 헬기 1대가 추락...",
+      "source": "Yonhap 연합뉴스",
+      "flag": "🇰🇷",
+      "country": "KR",
+      "highlight": false,
+      "published": "2026-12-27T11:02:14+00:00",
+      "published_ts": 1798369334.0
+    },
     {
       "title": "428 killed in disasters across Nepal since Mid-April, excluding Bhotekoshi Floods",
       "link": "https://english.onlinekhabar.com/428-killed-in-disasters-across-nepal-since-mid-april-excluding-bhotekoshi-floods.html",
