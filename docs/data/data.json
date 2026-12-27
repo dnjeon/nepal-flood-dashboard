@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T01:50:18.412005+00:00",
-  "total": 0,
+  "updated_at": "2026-12-27T07:52:14.432962+00:00",
+  "total": 1,
   "highlight_count": 0,
   "sources": [
     {
@@ -12,7 +12,7 @@
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -52,5 +52,17 @@
       "error": null
     }
   ],
-  "items": []
+  "items": [
+    {
+      "title": "428 killed in disasters across Nepal since Mid-April, excluding Bhotekoshi Floods",
+      "link": "https://english.onlinekhabar.com/428-killed-in-disasters-across-nepal-since-mid-april-excluding-bhotekoshi-floods.html",
+      "summary": "Kathmandu, December 27 A total of 8,819 disaster incidents have been recorded across the country since last April, excluding the Bhotekoshi floods. The incidents have claimed 428 lives and left 2,775 people injured. According to the National Disaster Risk Reduction and Management Authority (NDRRMA), 17 people remain missing, while 11,207 families across the country have […] The post 428 killed in ",
+      "source": "Online Khabar (EN)",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-12-27T07:37:17+00:00",
+      "published_ts": 1798357037.0
+    }
+  ]
 }
