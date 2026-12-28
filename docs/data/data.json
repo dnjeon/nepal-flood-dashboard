@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T10:55:53.186821+00:00",
-  "total": 1,
+  "updated_at": "2026-12-28T21:22:30.285298+00:00",
+  "total": 0,
   "highlight_count": 0,
   "sources": [
     {
@@ -12,7 +12,7 @@
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -52,17 +52,5 @@
       "error": null
     }
   ],
-  "items": [
-    {
-      "title": "RPP demands immediate Rs 1 million aid for each Bhotekoshi flood-affected family",
-      "link": "https://english.onlinekhabar.com/rpp-demands-immediate-rs-1-million.html",
-      "summary": "Kathmandu, December 28 The Rastriya Prajatantra Party (RPP) has asked the government to immediately provide at least Rs 1 million in relief to each family affected by the Bhotekoshi flood. Speaking at the special session of the House of Representatives on Monday, RPP Chief Whip Khushbu Oli said the government had shown it could introduce […] The post RPP demands immediate Rs 1 million aid for each",
-      "source": "Online Khabar (EN)",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": "2026-12-28T08:26:43+00:00",
-      "published_ts": 1798446403.0
-    }
-  ]
+  "items": []
 }
