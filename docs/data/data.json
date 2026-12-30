@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T19:51:28.393725+00:00",
-  "total": 1,
+  "updated_at": "2026-12-30T01:12:01.800758+00:00",
+  "total": 0,
   "highlight_count": 0,
   "sources": [
     {
@@ -18,7 +18,7 @@
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -52,17 +52,5 @@
       "error": null
     }
   ],
-  "items": [
-    {
-      "title": "NRB eases access to new loans and repayment for Rasuwa-Bhotekoshi flood survivors",
-      "link": "https://risingnepaldaily.com/news/90402",
-      "summary": "Kathmandu, Dec 29: The Nepal Rastra Bank (NRB) has introduced special provisions for banks and financial institutions (B...",
-      "source": "The Rising Nepal",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": "2026-12-29T14:10:53+00:00",
-      "published_ts": 1798553453.0
-    }
-  ]
+  "items": []
 }
