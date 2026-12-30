@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-30T08:00:10.699630+00:00",
-  "total": 0,
+  "updated_at": "2026-12-30T15:57:58.042679+00:00",
+  "total": 2,
   "highlight_count": 0,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -52,5 +52,28 @@
       "error": null
     }
   ],
-  "items": []
+  "items": [
+    {
+      "title": "Gandaki Speaker urges equal priority for reconstruction in Trishuli and Budhi Gandaki areas",
+      "link": "https://english.onlinekhabar.com/gandaki-speaker-urges-equal-priority-for-reconstruction-in-trishuli-and-budhi-gandaki-areas.html",
+      "summary": "Kathmandu, December 30 Gandaki Province Assembly Speaker Krishna Prasad Dhital has urged the government not to overlook disaster-affected areas along the Trishuli and Budhi Gandaki rivers while focusing on reconstruction in the Bhotekoshi and Kaligandaki corridors. Speaking at a meeting of the Parliamentary Special Committee on the Study and Monitoring of Disasters in the Bhotekoshi […] The post G",
+      "source": "Online Khabar (EN)",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-12-30T09:55:32+00:00",
+      "published_ts": 1798624532.0
+    },
+    {
+      "title": "Four months on, experts still divided over name and cause of Bhotekoshi disaster",
+      "link": "https://kathmandupost.com/national/2026/12/30/four-months-on-experts-still-divided-over-name-and-cause-of-bhotekoshi-disaster",
+      "summary": "A government-appointed panel has missed its 90-day deadline to submit a scientific assessment of the August 26 flood in Rasuwa. Its members also disagree over what the disaster should be called.",
+      "source": "The Kathmandu Post",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": null,
+      "published_ts": 0
+    }
+  ]
 }
