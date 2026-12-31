@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-31T02:12:38.182832+00:00",
-  "total": 2,
-  "highlight_count": 0,
+  "updated_at": "2026-12-31T09:34:14.191773+00:00",
+  "total": 9,
+  "highlight_count": 5,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
       "name": "The Rising Nepal",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": null
+      "error": "The read operation timed out"
     },
     {
       "name": "Nepal News",
@@ -30,13 +30,13 @@
     {
       "name": "Yonhap (EN)",
       "ok": true,
-      "count": 0,
+      "count": 3,
       "error": null
     },
     {
       "name": "Yonhap 연합뉴스",
       "ok": true,
-      "count": 0,
+      "count": 2,
       "error": null
     },
     {
@@ -54,15 +54,92 @@
   ],
   "items": [
     {
-      "title": "Gandaki Speaker urges equal priority for reconstruction in Trishuli and Budhi Gandaki areas",
-      "link": "https://english.onlinekhabar.com/gandaki-speaker-urges-equal-priority-for-reconstruction-in-trishuli-and-budhi-gandaki-areas.html",
-      "summary": "Kathmandu, December 30 Gandaki Province Assembly Speaker Krishna Prasad Dhital has urged the government not to overlook disaster-affected areas along the Trishuli and Budhi Gandaki rivers while focusing on reconstruction in the Bhotekoshi and Kaligandaki corridors. Speaking at a meeting of the Parliamentary Special Committee on the Study and Monitoring of Disasters in the Bhotekoshi […] The post G",
+      "title": "Government unveils 17-point plan on disaster preparedness and recovery",
+      "link": "https://english.onlinekhabar.com/government-unveils-17-point-plan.html",
+      "summary": "Kathmandu, December 31 The National Council for Disaster Risk Reduction and Management has made 17 decisions on disaster response, early warning, temporary shelters, earthquake preparedness and reconstruction. Prime Minister Balendra Shah chaired the council’s 22nd meeting today. The meeting reviewed damage caused by floods in the Rasuwa-Bhotekoshi, Budhigandaki and Kaligandaki areas, along with p",
       "source": "Online Khabar (EN)",
       "flag": "🇳🇵",
       "country": "NP",
       "highlight": false,
-      "published": "2026-12-30T09:55:32+00:00",
-      "published_ts": 1798624532.0
+      "published": "2026-12-31T09:21:09+00:00",
+      "published_ts": 1798708869.0
+    },
+    {
+      "title": "Durga Prasai seeks land from government to build 20 homes for Bhotekoshi flood victims",
+      "link": "https://english.onlinekhabar.com/durga-prasai-home-bhotekoshi-flood.html",
+      "summary": "Kathmandu, December 31 Durga Prasai has asked the government to provide land to build 20 houses for families displaced by the Bhotekoshi floods. Prasai sent a letter to the government on the letterhead of his Nepal Path Party, requesting land for the proposed housing project. In the letter addressed to the prime minister, he urged […] The post Durga Prasai seeks land from government to build 20 ho",
+      "source": "Online Khabar (EN)",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2026-12-31T09:05:01+00:00",
+      "published_ts": 1798707901.0
+    },
+    {
+      "title": "네팔 홍수 4개월만에 2명 찾았지만…아직 돌아오지 못한 7명",
+      "link": "https://www.yna.co.kr/view/AKR20261231130700003",
+      "summary": "(서울=연합뉴스) 김윤구 김동호 기자 = 2026년의 마지막 날인 31일 네팔 대홍수로 실종된 직원 9명의 소식을 기다려온 두산에너빌리티와 한국...",
+      "source": "Yonhap 연합뉴스",
+      "flag": "🇰🇷",
+      "country": "KR",
+      "highlight": true,
+      "published": "2026-12-31T07:39:58+00:00",
+      "published_ts": 1798702798.0
+    },
+    {
+      "title": "네팔 홍수 실종 한국인 9명 중 2명 시신 확인…사고 4개월만(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261231108251504",
+      "summary": "(서울=연합뉴스) 민선희 김윤구 김동호 기자 = 외교부는 네팔 홍수로 수습된 시신 신원을 확인하는 과정에서 실종된 한국인 2명과 신원이 일치하는...",
+      "source": "Yonhap 연합뉴스",
+      "flag": "🇰🇷",
+      "country": "KR",
+      "highlight": true,
+      "published": "2026-12-31T07:15:05+00:00",
+      "published_ts": 1798701305.0
+    },
+    {
+      "title": "(LEAD) Bodies of 2 S. Koreans missing in Nepal floods identified 4 months after disaster",
+      "link": "https://en.yna.co.kr/view/AEN20261231005051315",
+      "summary": "SEOUL, Dec. 31 (Yonhap) -- The bodies of two South Korean nationals who went mis...",
+      "source": "Yonhap (EN)",
+      "flag": "🇰🇷",
+      "country": "KR",
+      "highlight": true,
+      "published": "2026-12-31T07:10:49+00:00",
+      "published_ts": 1798701049.0
+    },
+    {
+      "title": "Bodies of 2 S. Koreans missing in Nepal floods identified: foreign ministry",
+      "link": "https://en.yna.co.kr/view/AEN20261231005000315",
+      "summary": "SEOUL, Dec. 31 (Yonhap) -- The bodies of two South Korean nationals who went mis...",
+      "source": "Yonhap (EN)",
+      "flag": "🇰🇷",
+      "country": "KR",
+      "highlight": true,
+      "published": "2026-12-31T05:51:18+00:00",
+      "published_ts": 1798696278.0
+    },
+    {
+      "title": "(URGENT) Of 9 S. Koreans missing in Nepal floods, bodies of 2 identified: foreign ministry",
+      "link": "https://en.yna.co.kr/view/AEN20261231004800315",
+      "summary": "(END)",
+      "source": "Yonhap (EN)",
+      "flag": "🇰🇷",
+      "country": "KR",
+      "highlight": true,
+      "published": "2026-12-31T05:45:45+00:00",
+      "published_ts": 1798695945.0
+    },
+    {
+      "title": "Nepal counts the cost of disasters but overlooks what communities lose",
+      "link": "https://kathmandupost.com/national/2026/12/31/nepal-counts-the-cost-of-disasters-but-overlooks-what-communities-lose",
+      "summary": "The Rasuwa-Bhotekoshi disaster destroyed more than homes and infrastructure. It left survivors grappling with grief and the loss of cultural heritage and indigenous knowledge—losses Nepal’s disaster assessments largely overlook.",
+      "source": "The Kathmandu Post",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": null,
+      "published_ts": 0
     },
     {
       "title": "Four months on, experts still divided over name and cause of Bhotekoshi disaster",
