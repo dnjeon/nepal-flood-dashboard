@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T09:34:14.191773+00:00",
-  "total": 9,
-  "highlight_count": 5,
+  "updated_at": "2026-12-31T17:29:30.481804+00:00",
+  "total": 7,
+  "highlight_count": 3,
   "sources": [
     {
       "name": "The Kathmandu Post",
@@ -17,9 +17,9 @@
     },
     {
       "name": "The Rising Nepal",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "The read operation timed out"
+      "error": null
     },
     {
       "name": "Nepal News",
@@ -36,7 +36,7 @@
     {
       "name": "Yonhap 연합뉴스",
       "ok": true,
-      "count": 2,
+      "count": 0,
       "error": null
     },
     {
@@ -74,28 +74,6 @@
       "highlight": false,
       "published": "2026-12-31T09:05:01+00:00",
       "published_ts": 1798707901.0
-    },
-    {
-      "title": "네팔 홍수 4개월만에 2명 찾았지만…아직 돌아오지 못한 7명",
-      "link": "https://www.yna.co.kr/view/AKR20261231130700003",
-      "summary": "(서울=연합뉴스) 김윤구 김동호 기자 = 2026년의 마지막 날인 31일 네팔 대홍수로 실종된 직원 9명의 소식을 기다려온 두산에너빌리티와 한국...",
-      "source": "Yonhap 연합뉴스",
-      "flag": "🇰🇷",
-      "country": "KR",
-      "highlight": true,
-      "published": "2026-12-31T07:39:58+00:00",
-      "published_ts": 1798702798.0
-    },
-    {
-      "title": "네팔 홍수 실종 한국인 9명 중 2명 시신 확인…사고 4개월만(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261231108251504",
-      "summary": "(서울=연합뉴스) 민선희 김윤구 김동호 기자 = 외교부는 네팔 홍수로 수습된 시신 신원을 확인하는 과정에서 실종된 한국인 2명과 신원이 일치하는...",
-      "source": "Yonhap 연합뉴스",
-      "flag": "🇰🇷",
-      "country": "KR",
-      "highlight": true,
-      "published": "2026-12-31T07:15:05+00:00",
-      "published_ts": 1798701305.0
     },
     {
       "title": "(LEAD) Bodies of 2 S. Koreans missing in Nepal floods identified 4 months after disaster",
