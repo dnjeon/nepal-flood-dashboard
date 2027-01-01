@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T03:20:06.485560+00:00",
-  "total": 6,
+  "updated_at": "2027-01-01T11:29:39.296904+00:00",
+  "total": 4,
   "highlight_count": 3,
   "sources": [
     {
@@ -12,7 +12,7 @@
     {
       "name": "Online Khabar (EN)",
       "ok": true,
-      "count": 2,
+      "count": 0,
       "error": null
     },
     {
@@ -53,28 +53,6 @@
     }
   ],
   "items": [
-    {
-      "title": "Government unveils 17-point plan on disaster preparedness and recovery",
-      "link": "https://english.onlinekhabar.com/government-unveils-17-point-plan.html",
-      "summary": "Kathmandu, December 31 The National Council for Disaster Risk Reduction and Management has made 17 decisions on disaster response, early warning, temporary shelters, earthquake preparedness and reconstruction. Prime Minister Balendra Shah chaired the council’s 22nd meeting today. The meeting reviewed damage caused by floods in the Rasuwa-Bhotekoshi, Budhigandaki and Kaligandaki areas, along with p",
-      "source": "Online Khabar (EN)",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": "2026-12-31T09:21:09+00:00",
-      "published_ts": 1798708869.0
-    },
-    {
-      "title": "Durga Prasai seeks land from government to build 20 homes for Bhotekoshi flood victims",
-      "link": "https://english.onlinekhabar.com/durga-prasai-home-bhotekoshi-flood.html",
-      "summary": "Kathmandu, December 31 Durga Prasai has asked the government to provide land to build 20 houses for families displaced by the Bhotekoshi floods. Prasai sent a letter to the government on the letterhead of his Nepal Path Party, requesting land for the proposed housing project. In the letter addressed to the prime minister, he urged […] The post Durga Prasai seeks land from government to build 20 ho",
-      "source": "Online Khabar (EN)",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": "2026-12-31T09:05:01+00:00",
-      "published_ts": 1798707901.0
-    },
     {
       "title": "(LEAD) Bodies of 2 S. Koreans missing in Nepal floods identified 4 months after disaster",
       "link": "https://en.yna.co.kr/view/AEN20261231005051315",
