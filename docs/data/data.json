@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-01T11:29:39.296904+00:00",
-  "total": 4,
+  "updated_at": "2027-01-01T18:59:20.900866+00:00",
+  "total": 5,
   "highlight_count": 3,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -18,7 +18,7 @@
     {
       "name": "The Rising Nepal",
       "ok": true,
-      "count": 0,
+      "count": 2,
       "error": null
     },
     {
@@ -54,6 +54,28 @@
   ],
   "items": [
     {
+      "title": "Fifteen bodies to be exhumed in Chitwan",
+      "link": "https://risingnepaldaily.com/news/90511",
+      "summary": "Chitwan, Jan 1: Fifteen additional bodies of those who died in the August 26 Bhotekoshi-Trishuli river system floods are...",
+      "source": "The Rising Nepal",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2027-01-01T14:19:08+00:00",
+      "published_ts": 1798813148.0
+    },
+    {
+      "title": "One body recovered from Trishuli flood ravages",
+      "link": "https://risingnepaldaily.com/news/90510",
+      "summary": "Trishuli (Nuwakot), Jan 1: The remains of a male were recovered from the rubble of a house ravaged by the Bhotekoshi-Tri...",
+      "source": "The Rising Nepal",
+      "flag": "🇳🇵",
+      "country": "NP",
+      "highlight": false,
+      "published": "2027-01-01T14:15:43+00:00",
+      "published_ts": 1798812943.0
+    },
+    {
       "title": "(LEAD) Bodies of 2 S. Koreans missing in Nepal floods identified 4 months after disaster",
       "link": "https://en.yna.co.kr/view/AEN20261231005051315",
       "summary": "SEOUL, Dec. 31 (Yonhap) -- The bodies of two South Korean nationals who went mis...",
@@ -85,17 +107,6 @@
       "highlight": true,
       "published": "2026-12-31T05:45:45+00:00",
       "published_ts": 1798695945.0
-    },
-    {
-      "title": "Nepal counts the cost of disasters but overlooks what communities lose",
-      "link": "https://kathmandupost.com/national/2026/12/31/nepal-counts-the-cost-of-disasters-but-overlooks-what-communities-lose",
-      "summary": "The Rasuwa-Bhotekoshi disaster destroyed more than homes and infrastructure. It left survivors grappling with grief and the loss of cultural heritage and indigenous knowledge—losses Nepal’s disaster assessments largely overlook.",
-      "source": "The Kathmandu Post",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": null,
-      "published_ts": 0
     }
   ]
 }
