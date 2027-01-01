@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31T22:48:05.456805+00:00",
-  "total": 7,
+  "updated_at": "2027-01-01T03:20:06.485560+00:00",
+  "total": 6,
   "highlight_count": 3,
   "sources": [
     {
       "name": "The Kathmandu Post",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -112,17 +112,6 @@
       "title": "Nepal counts the cost of disasters but overlooks what communities lose",
       "link": "https://kathmandupost.com/national/2026/12/31/nepal-counts-the-cost-of-disasters-but-overlooks-what-communities-lose",
       "summary": "The Rasuwa-Bhotekoshi disaster destroyed more than homes and infrastructure. It left survivors grappling with grief and the loss of cultural heritage and indigenous knowledge—losses Nepal’s disaster assessments largely overlook.",
-      "source": "The Kathmandu Post",
-      "flag": "🇳🇵",
-      "country": "NP",
-      "highlight": false,
-      "published": null,
-      "published_ts": 0
-    },
-    {
-      "title": "Four months on, experts still divided over name and cause of Bhotekoshi disaster",
-      "link": "https://kathmandupost.com/national/2026/12/30/four-months-on-experts-still-divided-over-name-and-cause-of-bhotekoshi-disaster",
-      "summary": "A government-appointed panel has missed its 90-day deadline to submit a scientific assessment of the August 26 flood in Rasuwa. Its members also disagree over what the disaster should be called.",
       "source": "The Kathmandu Post",
       "flag": "🇳🇵",
       "country": "NP",
